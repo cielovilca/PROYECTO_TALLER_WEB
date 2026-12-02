@@ -1,0 +1,103 @@
+/* ==========================================
+   LAYOUT TIPO CRISOL (Izquierda + Fila para audio/botón)
+   ========================================== */
+
+.detalles2 {
+   font-family: 'Inter', sans-serif;
+   font-weight: bold;
+   display: flex;
+   flex-direction: column;
+   align-items: flex-start;   /* Todo a la izquierda */
+   gap: 15px;                 /* Espacio entre elementos */
+   padding: 10px;
+}
+
+.junto p {
+    margin: 0;
+}
+
+.titulo {
+    font-size: 24px;
+    color: #333;
+}
+
+.autor, .editorial {
+    font-size: 15px;
+    color: grey;
+    text-decoration: none;
+}
+
+/* ✅ PRECIO A LA IZQUIERDA */
+.precio {
+    font-size: 22px;
+    color: darkblue;
+    margin: 0;
+}
+
+/* ✅ FILA: AUDIO + BOTÓN AÑADIR AL CARRITO */
+.audio-y-carrito {
+    display: flex;
+    align-items: center;
+    gap: 20px;                 /* Espacio entre audio y botón */
+    margin: 0;
+}
+
+.audio-preview {
+    width: 250px;              /* Tamaño más compacto */
+    max-width: 100%;
+}
+
+.btn-carrito {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #2e7d32;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    transition: background 0.2s;
+}
+
+.btn-carrito:hover {
+    background-color: #1b5e20;
+}
+
+/* ✅ FAVORITO Y COMPARTIR A LA IZQUIERDA */
+.opciones-horizontal {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    margin: 0;
+}
+
+.opcion-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    color: darkblue;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.opcion-item img {
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+}
+
+/* ✅ TÍTULO RESEÑA */
+.detalles2 h3 {
+    margin: 10px 0 0 0;
+    color: darkblue;
+    font-size: 18px;
+}
+
+.reseña {
+    font-size: 14px;
+    font-weight: normal;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}

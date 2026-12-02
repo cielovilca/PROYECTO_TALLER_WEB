@@ -1,0 +1,53 @@
+/* Contenedor de las 3 cajas (Mangas, Greg, Ediciones) */
+.tabla-contenedora {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    gap: 30px;               
+    padding: 40px 20px;      
+    max-width: 1200px;       
+    margin: 0 auto;         
+    flex-wrap: wrap;         
+}
+
+.box {
+    flex: 0 1 auto;          
+    max-width: 350px;       
+    width: 100%;
+    
+    background-repeat: no-repeat;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;      
+}
+
+/* Las imágenes dentro de las cajas */
+.box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    filter: brightness(1.1);
+}
+
+.box:active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+    .tabla-contenedora {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .box {
+        max-width: 90%;
+    }
+}

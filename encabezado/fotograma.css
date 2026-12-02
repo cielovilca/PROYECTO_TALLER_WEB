@@ -1,0 +1,27 @@
+.texto-bienvenida {
+    color: white;             
+    background-color: black;   
+    font-family: Arial, sans-serif; 
+    font-weight: bold;
+    text-align: center;
+    animation-duration: 3s;
+    animation-name: slidein;
+    font-size: 16px;
+    padding: 10px;             
+}
+
+
+@keyframes slidein{
+    from{
+        margin-left: 100%;
+        width: 300%;
+    }
+    to{
+        margin-left: 0%;
+        width: 100%;
+    }
+    75% {
+    font-size: 300%;
+    margin-left: 25%;
+    width: 150%;}
+}

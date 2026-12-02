@@ -1,0 +1,225 @@
+/* --- Estilos de la Sección --- */
+.seccion-categoria {
+    width: 100%;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+}
+
+.titulo-categoria {
+    text-align: center;
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 30px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+/* --- El Contenedor Deslizante --- */
+.slider-categoria {
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+.slider-categoria::-webkit-scrollbar {
+    display: none;
+}
+
+/* --- La Pista de Libros (Centrada y amplia) --- */
+.track-libros {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 30px; 
+    max-width: 1300px;
+    margin: 0 auto; 
+    padding: 10px;
+}
+
+/* --- Tarjeta Individual de cada Libro (Más ancha y amplia) --- */
+.libro-card {
+    flex: 0 0 auto;
+    width: 250px;  
+    scroll-snap-align: start;
+    
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Efecto al pasar el mouse sobre un libro */
+.libro-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+.libro-card img {
+    width: 100%;
+    height: 320px; 
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Textos del libro */
+.titulo-libro {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    margin: 8px 0;
+    font-family: Arial, sans-serif;
+}
+
+.autor-libro {
+    font-size: 15px;
+    color: #666666;
+    margin: 0 0 8px 0;
+    font-family: Arial, sans-serif;
+}
+
+.detalles-libro {
+    font-size: 14px;
+    color: #777777;
+    margin: 0 0 12px 0;
+    line-height: 1.4;
+    font-family: Arial, sans-serif;
+}
+
+.precio-libro {
+    font-size: 18px;
+    color: #e74c3c;
+    font-weight: bold;
+    margin: 0 0 15px 0;
+    font-family: Arial, sans-serif;
+}
+
+.btn-ver-libro {
+    width: 100%;
+    padding: 12px;
+    background-color: #002b55;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-ver-libro:hover {
+    background-color: #166534;
+}
+.btn-ver-libro { display:block; box-sizing:border-box; text-align:center; text-decoration:none; }
+
+
+@media screen and (max-width: 992px) {
+    .seccion-categoria {
+        padding: 30px 15px;
+    }
+    
+    .titulo-categoria {
+        font-size: 28px;
+        margin-bottom: 25px;
+    }
+    
+    .track-libros {
+        gap: 20px;
+        max-width: 100%;
+    }
+    
+    .libro-card {
+        width: 220px;
+        padding: 18px;
+    }
+    
+    .libro-card img {
+        height: 280px;
+    }
+    
+    .titulo-libro {
+        font-size: 18px;
+    }
+    
+    .autor-libro {
+        font-size: 14px;
+    }
+    
+    .detalles-libro {
+        font-size: 13px;
+    }
+    
+    .precio-libro {
+        font-size: 17px;
+    }
+    
+    .btn-ver-libro {
+        padding: 11px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .seccion-categoria {
+        padding: 25px 10px;
+    }
+    
+    .titulo-categoria {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+    
+    .track-libros {
+        gap: 15px;
+        padding: 5px;
+        justify-content: flex-start;
+    }
+    
+    .libro-card {
+        width: 180px;
+        padding: 15px;
+        border-radius: 10px;
+    }
+    
+    .libro-card:hover {
+        transform: translateY(-4px);
+    }
+    
+    .libro-card img {
+        height: 240px;
+        margin-bottom: 12px;
+        border-radius: 6px;
+    }
+    
+    .titulo-libro {
+        font-size: 16px;
+        margin: 6px 0;
+    }
+    
+    .autor-libro {
+        font-size: 13px;
+        margin-bottom: 6px;
+    }
+    
+    .detalles-libro {
+        font-size: 12px;
+        margin-bottom: 10px;
+    }
+    
+    .precio-libro {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+    
+    .btn-ver-libro {
+        padding: 10px;
+        font-size: 13px;
+        border-radius: 5px;
+    }
+}
