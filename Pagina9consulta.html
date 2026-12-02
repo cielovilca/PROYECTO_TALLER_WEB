@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LibroVive - Inicio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="encabezado/CSS.css">
+     <link rel="stylesheet" href="encabezado/cuerpo.css">
+    <link rel="stylesheet" href="piedepagina/pie.css">
+    <link rel="stylesheet" href="encabezado/comun.css">
+    <link rel="stylesheet" href="Menu/menu.css">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #ffffff;
+        color: #1a5276;
+        padding: 0; /* ← CAMBIADO: Antes era 30px 60px. Ahora es 0 para quitar el margen de la página */
+        min-height: 100vh;
+    }
+
+    .titulo-principal {
+        text-align: center;
+        font-size: 36px;
+        color: #1a5276;
+        margin-bottom: 40px;
+        margin-top: 40px; /* Agregado un poco de espacio superior ya que quitamos el padding del body */
+        font-weight: bold;
+    }
+
+    .contenedor-cards {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 30px;
+        padding: 0 20px; /* ← OPCIONAL: Un pequeño espacio a los lados solo para que en celulares no pegue al borde */
+    }
+
+    .card {
+        border: 2px solid #7dcea0;
+        border-radius: 8px;
+        padding: 25px;
+        flex: 1;
+        min-width: 250px;
+        max-width: 300px;
+        background-color: #ffffff;
+    }
+
+    .card-titulo {
+        font-size: 20px;
+        font-weight: bold;
+        color: #1a5276;
+        margin-bottom: 20px;
+    }
+
+    .card ul {
+        list-style-type: disc;
+        padding-left: 25px;
+    }
+
+    .card ul li {
+        margin-bottom: 12px;
+        font-size: 15px;
+        color: #2980b9;
+        line-height: 1.4;
+    }
+
+    .card ul li:hover {
+        color: #1a5276;
+        text-decoration: underline;
+        cursor: pointer;
+    }
+
+    /* Separación del bloque de evidencia respecto a las tarjetas */
+    #bloque-p10 {
+        margin-top: 60px;
+        margin-bottom: 50px;
+        padding: 30px !important;
+    }
+
+    .texto-final {
+        text-align: center;
+        margin-top: 40px;
+        margin-bottom: 20px;
+        font-size: 16px;
+        color: #1a5276;
+        font-weight: bold;
+    }
+</style>
+    <link rel="stylesheet" href="favoritos/favoritos.css">
+    <link rel="stylesheet" href="carrito/carritojs.css">
+</head>
+<body>
+
+
+    <!-- 2. BARRA PRINCIPAL (Main Bar) -->
+    <header class="main-header">
+        <div class="main-bar">
+            <div class="header-container main-content">
+                <a class="marca" href="index.html">
+                    <div class="icono-libro"><img class="logo-libro" src="imagen/lo.png" alt="Logo Libro"></div>
+                    <div class="logo">
+                        <div class="logo-text">
+                            <div class="brand-name"><span class="brand-libro">LIBRO</span><span class="brand-vive">VIVE</span></div>
+                            <div class="tagline-container">
+                                <span class="tagline-line"></span>
+                                <span class="tagline-text">LIBRERÍA ONLINE</span>
+                                <span class="tagline-line"></span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <div class="search-container">
+                    <input type="text" class="search-input" placeholder="Buscar por Título, Autor o ISBN..." aria-label="Buscar">
+                    <button type="button" class="search-btn" aria-label="Buscar"></button>
+                </div>
+                <div class="icono">
+                    <a class="enlace-icono enlace-favoritos" href="Pagina11favoritos.html" title="Mis favoritos"><img class="ico-corazon" src="imagen/corazon.png" alt="Favoritos"><span class="contador-favoritos" id="contadorFavoritos"></span></a>
+                    <a class="enlace-icono enlace-carrito" href="Pagina6carrito.html" title="Mi carrito"><img class="ico-carrito" src="imagen/carrito.png" alt="Carrito"><span class="contador-carrito" id="contadorCarrito"></span></a>
+                    <a class="enlace-icono" href="Pagina9consulta.html"><img class="ico-ayuda" src="imagen/interro.png" alt="Ayuda"></a>
+                    <a class="enlace-icono" href="Pagina7Comentarios.html"><img class="ico-comentario" src="imagen/comentario.png" alt="Comentarios"></a>
+                    <a class="saludo" href="Pagina2login.html">
+                        <div class="saludo-hola">Hola</div>
+                        <div class="saludo-texto">Iniciar sesión</div>
+                    </a>
+                    <a class="enlace-icono" href="Pagina2login.html"><img class="ico-usuario" src="imagen/avatar.png" alt="Usuario"></a>
+                </div>
+            </div>
+        </div>
+        <nav class="nav-bar">
+            <div class="top-bar">
+                <ul class="nav-links">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#">MENU ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="Pagina13categoria_Ficcion.html">Ficcion</a></li>
+                            <li><a class="dropdown-item" href="Categoria_Noficcion.html">No Ficcion</a></li>
+                            <li><a class="dropdown-item" href="#">Revistas</a></li>
+                            <li><a class="dropdown-item" href="#">Infantiles</a></li>
+                            <li><a class="dropdown-item" href="categoria_juvenil.html">Juveniles</a></li>
+                        </ul>
+                    </li>               
+                    <li><a href="index.html"> Inicio</a></li>
+                    <li><a href="Pagina10OFERTA.html">Ofertas</a></li>
+                    <li><a href="Pagina8editorial.html">Editorial</a></li>
+                    <li><a href="Pagina5Autor.html">Autor</a></li>
+                    <li><a href="Pagina7Comentarios.html">Opiniones De Clientes</a></li>
+                    <li><a href="Pagina12Reclamacion.html">Libro De Reclamaciones</a></li>
+                    <li><a href="Pagina11favoritos.html">Favoritos</a></li>
+
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <h1 class="titulo-principal">Centro de Soporte</h1>
+
+    <div class="contenedor-cards">
+        <!-- Card 1 -->
+        <div class="card">
+            <div class="card-titulo">Todavía no he comprado</div>
+            <ul>
+                <li>¿Cómo realizar mi compra?</li>
+                <li>Servicio al Cliente</li>
+                <li>¿Tienen tienda física?</li>
+                <li>¿Son Libros importados?</li>
+                <li>¿Se puede comprar con factura?</li>
+                <li>¿Por qué pueden variar los precios de un libro?</li>
+                <li>¿Por qué a veces aparece más de un resultado a diferentes precios para un mismo título?</li>
+            </ul>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <div class="card-titulo">Ya he realizado mi pedido</div>
+            <ul>
+                <li>¿Quieres cambiar tu dirección?</li>
+                <li>¿Puedo anular una compra?</li>
+                <li>¿Cómo hago seguimiento a mi compra?</li>
+            </ul>
+        </div>
+
+        <!-- Card 3 (CORREGIDO: Ahora es un div válido, no un ol) -->
+        <div class="card">
+            <div class="card-titulo">Ya recibí mi pedido</div>
+            <ul>
+                <li>Recibí un producto equivocado o en mal estado. ¿Cómo ingreso mi reclamo?</li>
+                <li>¿Cómo pido el reembolso de dinero si hice una devolución de producto?</li>
+                <li>Garantía Legal, Cambios y/o Devoluciones de productos.</li>
+            </ul>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <div class="card-titulo">Quitar usuario</div>
+            <ul>
+                <li>¿Cómo puedo solicitar que se eliminen mis datos personales de Buscalibre?</li>
+            </ul>
+        </div>
+    </div> 
+
+    
+
+     <div id="bloque-p10" style="padding: 20px; margin-bottom: 30px; border: 2px dashed #1a5276; border-radius: 8px; background-color: #f9f9f9;">
+        <h3 style="text-align: center; margin-bottom: 15px; color: #1a5276;"></h3>
+
+        <!-- Este DIV será el 'firstElementChild' del body → Se pintará ROJO -->
+        <div style="padding: 10px; margin-bottom: 10px;">
+            <p>• ¿No sabes qué leer? Nosotros tenemos la recomendación exacta para tu estado de ánimo.</p>
+            <p>• De lectores para lectores. Únete a nuestra comunidad y comparte tu pasión por las letras.</p>
+            <p>Si tu consulta no es resuelta en estas preguntas frecuentes, puedes llamar al</p> <!-- Este será 'lastElementChild' del div → Se pintará AMARILLO -->
+        </div>
+
+        <!-- Este OL será el 'nextElementSibling' del div anterior → Se pintará AZUL -->
+        <ol style="padding: 15px 15px 15px 40px; margin-bottom: 10px;">
+            <li>+51 935456268</li>
+            <li>+51 967256289</li>
+            <li>+51 900542098</li>
+            <li>+51 910604500</li>
+        </ol>
+
+        <div style="padding: 10px;">
+            <a href="Pagina12Reclamacion.html" style="color: #1a5276;">reclamos</a> |
+            <a href="Pagina10OFERTA.html" style="color: #1a5276;">ofertas</a> |
+            <a href="Pagina7Comentarios.html" style="color: #1a5276;">comentarios</a>
+        </div>
+    </div>
+    <!-- MAPA Y VIDEO -->
+    <section class="informacion" style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px;">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.0790724014473!2d-71.541140125626!3d-16.42081003869009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91424b5b225a7d3d%3A0xe733ad95b9aa692f!2sLIBRERIA%20VIVI%20-%20DISTRIBUCIONES%20EL%20SABER!5e0!3m2!1ses-419!2spe!4v1789099039369!5m2!1ses-419!2spe"
+            title="Ubicación de la librería"
+            width="400" height="300" style="border:0; border-radius: 8px;"
+            allowfullscreen="" loading="lazy">
+        </iframe>
+            
+        <article class="tarjeta" style="border: 2px solid #7dcea0; border-radius: 8px; overflow: hidden; max-width: 400px;">
+            <video controls style="width: 100%;">
+                <source src="video/portada.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
+            <div class="tarjeta-contenido" style="padding: 15px; text-align: center;">
+                <h2>Cuanto más lees, más cosas sabrás</h2>
+            </div>
+        </article>
+    </section>
+         
+    <!-- PIE DE PÁGINA -->
+    <footer class="sitio-footer">
+        <div class="footer-contenedor">
+            <div class="footer-bloque">
+                <h3>Mi Proyecto Web</h3>
+                <p>Síguenos en redes sociales:<br>
+                    <a href="https://www.facebook.com/?locale=es_LA"><img src="piedepagina/facebook.png" width="30" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/"><img src="piedepagina/instagram.png" width="30" alt="Instagram"></a>
+                    <a href="https://www.whatsapp.com/?lang=es"><img src="piedepagina/whatsapp.png" width="30" alt="WhatsApp"></a>
+                </p>
+                <p>Métodos de pago:<br><img src="piedepagina/metodoPago.png" width="100" alt="Métodos de pago"></p>
+                <p>Libro de Reclamaciones:<br><img src="piedepagina/libroReclamacion.jpg" width="100" alt="Libro de Reclamaciones"></p>
+            </div>
+            <div class="footer-bloque">
+                <h3>Mi Cuenta</h3>
+                <ul class="footer-enlaces">
+                    <li><a href="Pagina6carrito.html">Mis pedidos</a></li>
+                    <li><a href="Pagina10OFERTA.html">Mis deseos</a></li>
+                    <li><a href="Pagina9consulta.html">Recojo en Tienda</a></li>
+                    <li><a href="Pagina7Comentarios.html">Preguntas Frecuentes</a></li>
+                </ul>
+                <h3>Sobre Nosotros</h3>
+                <ul class="footer-enlaces">
+                    <li><a href="Pagina14QuienesSomos.html">Quiénes Somos</a></li>
+                    <li><a href="Pagina9consulta.html">Nuestras Tiendas</a></li>
+                </ul>
+            </div>
+            <div class="footer-bloque">
+                <h3>Contáctanos</h3>
+                <ul class="footer-enlaces">
+                    <li><a href="tel:+5117411091">(01)741-1091</a></li>
+                    <li><a href="Pagina9consulta.html">Lun a Sáb de 8am a 8pm</a></li>
+                    <li><a href="mailto:atencion@libroVive.com.pe">atencion@libroVive.com.pe</a></li>
+                </ul>
+                <h3>Política</h3>
+                <ul class="footer-enlaces">
+                    <li><a href="#">Políticas de privacidad</a></li>
+                    <li><a href="#">Políticas de Cookies</a></li>
+                    <li><a href="#">Política de Cambios y Devoluciones</a></li>
+                </ul>
+            </div>
+            <div class="footer-bloque">
+                <h3>Términos y Condiciones</h3>
+                <ul class="footer-enlaces">
+                    <li><a href="#">Términos y Condiciones del Usuario</a></li>
+                    <li><a href="#">Términos y Condiciones Promocionales</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+         
+    <script src="consulta/consulta.js"></script> 
+<script src="favoritos/favoritos.js"></script>
+<script src="carrito/carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LibroVive - Opiniones de clientes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS_comentarios/comentarios.css">
+    <link rel="stylesheet" href="encabezado/CSS.css">
+    <link rel="stylesheet" href="piedepagina/pie.css">
+    <link rel="stylesheet" href="encabezado/comun.css">
+    <link rel="stylesheet" href="Menu/menu.css">
+    <link rel="stylesheet" href="encabezado/suscribete.css">
+
+
+    <link rel="stylesheet" href="favoritos/favoritos.css">
+    <link rel="stylesheet" href="carrito/carritojs.css">
+</head>
+<body>
+<header class="main-header">
+    <div class="main-bar">
+        <div class="header-container main-content">
+            <a class="marca" href="index.html">
+                <div class="icono-libro"><img class="logo-libro" src="imagen/lo.png" alt="Logo Libro"></div>
+                <div class="logo">
+                    <div class="logo-text">
+                        <div class="brand-name"><span class="brand-libro">LIBRO</span><span class="brand-vive">VIVE</span></div>
+                        <div class="tagline-container">
+                            <span class="tagline-line"></span>
+                            <span class="tagline-text">LIBRERÍA ONLINE</span>
+                            <span class="tagline-line"></span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Buscar por Título, Autor o ISBN..." aria-label="Buscar">
+                <button type="button" class="search-btn" aria-label="Buscar"></button>
+            </div>
+            <div class="icono">
+                <a class="enlace-icono enlace-favoritos" href="Pagina11favoritos.html" title="Mis favoritos"><img class="ico-corazon" src="imagen/corazon.png" alt="Favoritos"><span class="contador-favoritos" id="contadorFavoritos"></span></a>
+                <a class="enlace-icono enlace-carrito" href="Pagina6carrito.html" title="Mi carrito"><img class="ico-carrito" src="imagen/carrito.png" alt="Carrito"><span class="contador-carrito" id="contadorCarrito"></span></a>
+                <a class="enlace-icono" href="Pagina9consulta.html"><img class="ico-ayuda" src="imagen/interro.png" alt="Ayuda"></a>
+                <a class="enlace-icono" href="Pagina7Comentarios.html"><img class="ico-comentario" src="imagen/comentario.png" alt="Comentarios"></a>
+                <a class="saludo" href="Pagina2login.html">
+                    <div class="saludo-hola">Hola</div>
+                    <div class="saludo-texto">Iniciar sesión</div>
+                </a>
+                <a class="enlace-icono" href="Pagina2login.html"><img class="ico-usuario" src="imagen/avatar.png" alt="Usuario"></a>
+            </div>
+        </div>
+    </div>
+    <nav class="nav-bar">
+        <div class="top-bar">
+            <ul class="nav-links">
+                
+               <!-------------------MENU------------- -->
+                   
+               <nav class="navbar">
+        
+                   <!-- Contenedor general que alinea el menú y el buscador -->
+                   <div class="navbar-collapse">
+                    <ul class="navbar-nav">
+                
+                       <li class="nav-item dropdown">
+                       <a class="nav-link dropdown-toggle" href="#">MENU ▾</a>
+                      <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="Pagina13categoria_Ficcion.html">Ficcion</a></li>
+                          <li><a class="dropdown-item" href="Categoria_Noficcion.html">No Ficcion</a></li>
+                          <li><a class="dropdown-item" href="#">Revistas</a></li>
+                          <li><a class="dropdown-item" href="#">Infantiles</a></li>
+                          <li><a class="dropdown-item" href="categoria_juvenil.html">Juveniles</a></li>
+                       </ul>
+                       </li>               
+                    </ul>
+            
+                     </div>
+                </nav>
+                    <li><a href="index.html"> Inicio</a></li>
+                    <li><a href="Pagina10OFERTA.html">Ofertas</a></li>
+                    <li><a href="Pagina8editorial.html">Editorial</a></li>
+                    <li><a href="Pagina5Autor.html">Autor</a></li>
+                    <li><a href="Pagina7Comentarios.html">Opiniones De Clientes</a></li>
+                    <li><a href="Pagina12Reclamacion.html">Libro De Reclamaciones</a></li>
+                    <li><a href="Pagina11favoritos.html">Favoritos</a></li>
+
+            </ul>
+        </div>
+    </nav>
+</header>
+
+     <marquee class="marquee-normal" style="font-size: 16px !important; background-color: black; color: white; padding: 10px 0;">
+    ¡No te detengas! Sigue bajando y encuentra tu próxima lectura. 
+         </marquee>  
+    
+    
+<section class="book-comments">
+  <div class="comments-header">
+    <h2 class="comments-title">Reseñas de lectores</h2>
+    <h4 class="comments-subtitle">Opiniones de la comunidad </h4>
+  </div>
+
+  <div class="comments-list">
+
+    <!-- Comentario 1 -->
+    <article class="comment" tabindex="0">
+  <div class="comment-avatar">
+    <img src="imagen/avatar.png" alt="Avatar de María">
+  </div>
+  <div class="comment-body">
+    <header class="comment-meta">
+      <h3 class="comment-author">María González</h3>
+      <span class="comment-date">10 de octubre, 2026</span>
+    </header>
+
+    <div class="comment-book">
+      <span class="book-label">Sobre:</span>
+      <strong class="book-title">Cien años de soledad</strong>
+      <span class="book-author">— G. García Márquez</span>
+      <div class="rating" aria-label="5 de 5 estrellas">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+      </div>
+    </div>
+
+    <p class="comment-text">
+      Una obra maestra del realismo mágico. Cada página es un viaje por Macondo y la historia de los Buendía. 
+      La prosa de García Márquez es hipnótica y los personajes quedan grabados en la memoria para siempre.
+    </p>
+
+    <footer class="comment-actions">
+      <button class="action-btn liked">♥ <span>24</span></button>
+      <button class="action-btn">💬 <span>Responder</span></button>
+      <button class="action-btn">🔖 <span>Guardar</span></button>
+    </footer>
+  </div>
+</article>
+
+    <!-- Comentario 2 -->
+    <article class="comment"  tabindex="0">
+      <div class="comment-avatar">
+        <img src="imagen/avatar.png" alt="Avatar">
+      </div>
+      <div class="comment-body">
+        <header class="comment-meta">
+          <h3 class="comment-author">Carlos Ruiz</h3>
+          <span class="comment-date">8 de octubre, 2026</span>
+        </header>
+
+        <div class="comment-book">
+          <span class="book-label">Sobre:</span>
+          <strong class="book-title">La sombra del viento</strong>
+          <span class="book-author">— Carlos Ruiz Zafón</span>
+          <div class="rating" aria-label="4 de 5 estrellas">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star empty">★</span>
+          </div>
+        </div>
+
+        <p class="comment-text">
+          Una novela envolvente que mezcla misterio, romance y literatura dentro de la literatura. 
+          El Cementerio de los Libros Olvidados es un concepto fascinante.
+        </p>
+
+        <footer class="comment-actions">
+          <button class="action-btn">♡ <span>12</span></button>
+          <button class="action-btn">💬 <span>Responder</span></button>
+          <button class="action-btn">🔖 <span>Guardar</span></button>
+        </footer>
+      </div>
+    </article>
+
+    <!-- Comentario 3 -->
+    <article class="comment" tabindex="0">
+      <div class="comment-avatar">
+        <img src="imagen/avatar.png" alt="Avatar">
+      </div>
+      <div class="comment-body">
+        <header class="comment-meta">
+          <h3 class="comment-author">Lucía Fernández</h3>
+          <span class="comment-date">5 de octubre, 2026</span>
+        </header>
+
+        <div class="comment-book">
+          <span class="book-label">Sobre:</span>
+          <strong class="book-title">1984</strong>
+          <span class="book-author">— George Orwell</span>
+          <div class="rating" aria-label="5 de 5 estrellas">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+        </div>
+
+        <p class="comment-text">
+          Más vigente que nunca. Orwell construyó un mundo aterrador pero necesario. 
+          Una lectura obligatoria para entender el poder y la libertad.
+        </p>
+
+        <footer class="comment-actions">
+          <button class="action-btn">♡ <span>38</span></button>
+          <button class="action-btn">💬 <span>Responder</span></button>
+          <button class="action-btn">🔖 <span>Guardar</span></button>
+        </footer>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- Formulario para escribir nueva reseña -->
+  <div class="comment-form-wrapper">
+    <h3 class="form-title">Deja tu reseña</h3>
+     <div id="resultado"></div> 
+    <form class="comment-form">
+      <div class="form-group">
+        <label for="book-select">Libro</label>
+
+           <input id="book-select"    type="text" id="nombre" name="nombre" placeholder="Escribe el nombre del libro" required></input>
+      </div>
+
+      <div class="form-group">
+        <label>Tu calificación</label>
+        <div class="rating-input">
+          <input type="radio" id="s5" name="rating" value="5"><label for="s5">★</label>
+          <input type="radio" id="s4" name="rating" value="4"><label for="s4">★</label>
+          <input type="radio" id="s3" name="rating" value="3"><label for="s3">★</label>
+          <input type="radio" id="s2" name="rating" value="2"><label for="s2">★</label>
+          <input type="radio" id="s1" name="rating" value="1"><label for="s1">★</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="comment-text">Tu opinión</label>
+        <textarea id="comment-text" rows="4" placeholder="Comparte lo que te pareció el libro..."></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Publicar reseña</button>
+    </form>
+  </div>
+  </section>
+    
+    
+            <!-- 4. FILA SUSCRIPCIÓN -->
+        <section class="fila-suscripcion">
+    <div class="suscripcion-contenido">
+        <div class="suscripcion-cabecera">
+            <img src="Cuerpo_detalle/suscribir.png" alt="Suscríbete" class="suscrip-img" width="80">
+            <div class="suscripcion-texto">
+                <h2>SUSCRÍBETE</h2>
+                <p>Recibe las mejores ofertas y novedades literarias directamente en tu correo.</p>
+            </div>
+        </div>
+        
+        <form class="suscripcion-form" action="#" method="post">
+            <img src="Cuerpo_detalle/correo.png" alt="Compartir" class="icono-compartir-input" title="Compartir suscripción">
+            <input type="email" name="email" placeholder="Introduce tu correo electrónico" required>
+            <button type="submit">Unirse</button>
+        </form>
+    </div>
+</section>
+        
+                  <!-- MAPA -->
+
+        <section class="informacion">
+        <!-- Mapa a la izquierda -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.0790724014473!2d-71.541140125626!3d-16.42081003869009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91424b5b225a7d3d%3A0xe733ad95b9aa692f!2sLIBRERIA%20VIVI%20-%20DISTRIBUCIONES%20EL%20SABER!5e0!3m2!1ses-419!2spe!4v1789099039369!5m2!1ses-419!2spe"
+            title="Ubicación de la librería"
+            allowfullscreen=""
+            loading="lazy" >
+        </iframe>
+            
+        <!-- Video a la derecha -->
+        <article class="tarjeta">
+            <video controls>
+                <source src="video/portada.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
+
+            <div class="tarjeta-contenido">
+                <h2>Cuanto más lees, más cosas sabrás </h2>
+            </div>
+        </article>
+    </section>
+                  
+    <!-- PIE -->
+<footer class="sitio-footer">
+    <div class="footer-contenedor">
+        <div class="footer-bloque">
+            <h3>Mi Proyecto Web</h3>
+            <p>Síguenos en redes sociales:<br>
+                <a href="https://www.facebook.com/?locale=es_LA"><img src="piedepagina/facebook.png" width="30" alt="Facebook"></a>
+                <a href="https://www.instagram.com/"><img src="piedepagina/instagram.png" width="30" alt="Instagram"></a>
+                <a href="https://www.whatsapp.com/?lang=es"><img src="piedepagina/whatsapp.png" width="30" alt="WhatsApp"></a></p>
+            <p>Métodos de pago:<br><img src="piedepagina/metodoPago.png" width="100" alt="Métodos de pago"></p>
+            <p>Libro de Reclamaciones:<br><img src="piedepagina/libroReclamacion.jpg" width="100" alt="Libro de Reclamaciones"></p>
+        </div>
+        <div class="footer-bloque">
+            <h3>Mi Cuenta</h3>
+            <ul class="footer-enlaces">
+                <li><a href="Pagina6carrito.html">Mis pedidos</a></li>
+                <li><a href="Pagina10OFERTA.html">Mis deseos</a></li>
+                <li><a href="Pagina1encabezado.html">Recojo en Tienda</a></li>
+                <li><a href="Pagina7Comentarios.html">Preguntas Frecuentes</a></li>
+            </ul>
+            <h3>Sobre Nosotros</h3>
+            <ul class="footer-enlaces">
+                <li><a href="Pagina14QuienesSomos.html">Quiénes Somos</a></li>
+                <li><a href="Pagina1encabezado.html">Nuestras Tiendas</a></li>
+            </ul>
+        </div>
+        <div class="footer-bloque">
+            <h3>Contáctanos</h3>
+            <ul class="footer-enlaces">
+                <li><a href="tel:+5117411091">(01)741-1091</a></li>
+                <li><a href="Pagina1encabezado.html">Lun a Sáb de 8am a 8pm</a></li>
+                <li><a href="mailto:atencion@libroVive.com.pe">atencion@libroVive.com.pe</a></li>
+            </ul>
+            <h3>Política</h3>
+            <ul class="footer-enlaces">
+                <li><a href="#">Políticas de privacidad</a></li>
+                <li><a href="#">Políticas de Cookies</a></li>
+                <li><a href="#">Política de Cambios y Devoluciones</a></li>
+            </ul>
+        </div>
+        <div class="footer-bloque">
+            <h3>Términos y Condiciones</h3>
+            <ul class="footer-enlaces">
+                <li><a href="#">Términos y Condiciones del Usuario</a></li>
+                <li><a href="#">Términos y Condiciones Promocionales</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+    <script src="CSS_comentarios/comentarios.js"></script>
+<script src="favoritos/favoritos.js"></script>
+<script src="carrito/carrito.js"></script>
+</body>
+</html>
