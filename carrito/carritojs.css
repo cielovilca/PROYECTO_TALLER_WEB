@@ -1,0 +1,167 @@
+/* =====================================================================
+   carritojs.css  ·  Estilos del módulo de Carrito (carrito.js)
+   (CSS 100% externo, sin Bootstrap ni enlaces a otros sitios)
+   ===================================================================== */
+
+/* ---------- Globo con la cantidad, sobre el ícono del carrito ---------- */
+.icono .enlace-carrito {
+    position: relative;
+}
+
+.contador-carrito {
+    position: absolute;
+    top: -2px;
+    right: -6px;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    border-radius: 10px;
+    background: #003366;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1;
+    display: none;                 /* el JS lo muestra cuando hay libros */
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+    pointer-events: none;          /* el clic pasa al ícono */
+    animation: latido-carrito 0.35s ease;
+}
+
+@keyframes latido-carrito {
+    0%   { transform: scale(0.4); }
+    70%  { transform: scale(1.25); }
+    100% { transform: scale(1); }
+}
+
+/* ---------- Botón en cada tarjeta de libro ---------- */
+.btn-carrito-tarjeta {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 9px 6px;
+    border: none;
+    border-radius: 6px;
+    background: #003366;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-carrito-tarjeta:hover {
+    background: #166534;
+    transform: translateY(-1px);
+}
+
+/* ---------- Página "Mi carrito" ---------- */
+.cart-table td.price,
+.cart-table td.subtotal {
+    white-space: nowrap;
+}
+
+.book-title {
+    text-decoration: none;
+}
+
+a.book-title:hover {
+    text-decoration: underline;
+}
+
+.btn-quitar-item {
+    padding: 7px 12px;
+    border: 1px solid #003366;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #003366;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-quitar-item:hover {
+    background: #e63946;
+    border-color: #e63946;
+    color: #ffffff;
+}
+
+.cart-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.btn-vaciar-carrito {
+    padding: 8px 14px;
+    border: 1px solid #b3202f;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #b3202f;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-vaciar-carrito:hover {
+    background: #b3202f;
+    color: #ffffff;
+}
+
+.cart-vacio {
+    display: none;
+    text-align: center;
+    padding: 30px 10px;
+    color: #003366;
+}
+
+.cart-vacio h3,
+.cart-vacio p {
+    margin: 0 0 8px;
+}
+
+.cart-vacio a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background: #003366;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.cart-vacio a:hover {
+    background: #004685;
+}
+
+.nota-envio {
+    min-height: 1.2em;
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: #dbeaff;
+}
+
+.btn-cupon {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px 0;
+    border: 1px dashed #adff2f;
+    border-radius: 25px;
+    background: transparent;
+    color: #adff2f;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-cupon:hover {
+    background: #adff2f;
+    color: #003366;
+}
