@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LibroVive - Inicio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="encabezado/CSS.css">
+    <link rel="stylesheet" href="encabezado/fotograma.css">
+    <link rel="stylesheet" href="encabezado/carrusel.css">
+    <link rel="stylesheet" href="encabezado/deslizamiento.css">
+    <link rel="stylesheet" href="encabezado/box.css">
+     <link rel="stylesheet" href="encabezado/cuerpo.css">
+    <link rel="stylesheet" href="piedepagina/pie.css">
+    <link rel="stylesheet" href="encabezado/comun.css">
+    <link rel="stylesheet" href="Menu/menu.css">
+    <link rel="stylesheet" href="encabezado/suscribete.css">
+
+        
+        
+
+    <link rel="stylesheet" href="favoritos/favoritos.css">
+    <link rel="stylesheet" href="carrito/carritojs.css">
+</head>
+<body>
+
+    
+        
+        <!-- 2. BARRA PRINCIPAL (Main Bar) - Tu Verde Claro -->
+        <header class="main-header">
+    <div class="main-bar">
+        <div class="header-container main-content">
+            <a class="marca" href="Pagina1encabezado.html">
+                <div class="icono-libro"><img class="logo-libro" src="imagen/lo.png" alt="Logo Libro"></div>
+                <div class="logo">
+                    <div class="logo-text">
+                        <div class="brand-name"><span class="brand-libro">LIBRO</span><span class="brand-vive">VIVE</span></div>
+                        <div class="tagline-container">
+                            <span class="tagline-line"></span>
+                            <span class="tagline-text">LIBRERÍA ONLINE</span>
+                            <span class="tagline-line"></span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Buscar por Título, Autor o ISBN..." aria-label="Buscar">
+                <button type="button" class="search-btn" aria-label="Buscar"></button>
+            </div>
+            <div class="icono">
+                <a class="enlace-icono enlace-favoritos" href="Pagina11favoritos.html" title="Mis favoritos"><img class="ico-corazon" src="imagen/corazon.png" alt="Favoritos"><span class="contador-favoritos" id="contadorFavoritos"></span></a>
+                <a class="enlace-icono enlace-carrito" href="Pagina6carrito.html" title="Mi carrito"><img class="ico-carrito" src="imagen/carrito.png" alt="Carrito"><span class="contador-carrito" id="contadorCarrito"></span></a>
+                <a class="enlace-icono" href="Pagina9consulta.html"><img class="ico-ayuda" src="imagen/interro.png" alt="Ayuda"></a>
+                <a class="enlace-icono" href="Pagina7Comentarios.html"><img class="ico-comentario" src="imagen/comentario.png" alt="Comentarios"></a>
+                <a class="saludo" href="Pagina2login.html">
+                    <div class="saludo-hola">Hola</div>
+                    <div class="saludo-texto">Iniciar sesión</div>
+                </a>
+                <a class="enlace-icono" href="Pagina2login.html"><img class="ico-usuario" src="imagen/avatar.png" alt="Usuario"></a>
+            </div>
+        </div>
+    </div>
+    <nav class="nav-bar">
+        <div class="top-bar">
+            <ul class="nav-links">
+                
+                    <!-- BARRA DE NAVEGACIÓN (Nav Bar) - Azul Oscuro (Color secundario de tu logo) -->
+        <nav class="nav-bar">
+            <div class="top-bar">
+                <ul class="nav-links">
+             <!-------------------MENU------------- -->
+                   
+               <nav class="navbar">
+        
+                   <!-- Contenedor general que alinea el menú y el buscador -->
+                   <div class="navbar-collapse">
+                    <ul class="navbar-nav">
+                
+                    <li class="nav-item dropdown">
+                       <a class="nav-link dropdown-toggle" href="#">MENU ▾</a>
+                       <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="Pagina13categoria_Ficcion.html">Ficcion</a></li>
+                          <li><a class="dropdown-item" href="Categoria_Noficcion.html">No Ficcion</a></li>
+                          <li><a class="dropdown-item" href="#">Revistas</a></li>
+                          <li><a class="dropdown-item" href="#">Infantiles</a></li>
+                          <li><a class="dropdown-item" href="categoria_juvenil.html">Juveniles</a></li>
+                       </ul>
+                    </li>               
+                    </ul>
+            
+                 </div>
+              </nav>
+                    <li><a href="Pagina1encabezado.html"> Inicio</a></li>
+                    <li><a href="Pagina10OFERTA.html">Ofertas</a></li>
+                    <li><a href="Pagina8editorial.html">Editorial</a></li>
+                    <li><a href="Pagina5Autor.html">Autor</a></li>
+                    <li><a href="Pagina7Comentarios.html">Opiniones De Clientes</a></li>
+                    <li><a href="Pagina12Reclamacion.html">Libro De Reclamaciones</a></li>
+                    <li><a href="Pagina11favoritos.html">Favoritos</a></li>
+
+            </ul>
+        </div>
+    </nav>
+</header>
+
+        <!-- FOTOGRAMA-->
+        
+<h5 class="texto-bienvenida">
+    Bienvenidos, donde las historias cobran vida y cada página abre un nuevo mundo
+</h5>           
+        <!-- OFERTAS/CARRUSEL -->
+        
+         <div class="carousel">
+              <!-- Controles ocultos para manejar los estados -->
+         <input type="radio" name="carousel" id="slide1" checked>
+         <input type="radio" name="carousel" id="slide2">
+         <input type="radio" name="carousel" id="slide3">
+
+               <!-- Diapositivas -->
+         <div class="slides">
+
+        <div class="slide">
+            <a href="Pagina10OFERTA.html"><img src="imagen/oferta2.png" alt="Imagen 1"></a>
+        </div>
+
+        <div class="slide">
+            <a href="Pagina10OFERTA.html"><img src="imagen/oferta1.png" alt="Imagen 1"></a>
+        </div>
+
+        <div class="slide">
+            <a href="Pagina10OFERTA.html"><img src="imagen/oferta3.png" alt="Imagen 1"></a>
+        </div>
+
+         </div>
+                   <!-- Flechas de navegación (Izquierda / Derecha) -->
+         <div class="nav-arrows">
+            <div class="arrow-group" id="arrows1">
+               <label for="slide3" class="prev">&#10094;</label>
+               <label for="slide2" class="next">&#10095;</label>
+            </div>
+            <div class="arrow-group" id="arrows2">
+               <label for="slide1" class="prev">&#10094;</label>
+               <label for="slide3" class="next">&#10095;</label>
+            </div>
+            <div class="arrow-group" id="arrows3">
+               <label for="slide2" class="prev">&#10094;</label>
+               <label for="slide1" class="next">&#10095;</label>
+            </div>
+        </div>
+
+                    <!-- Puntos indicadores inferiores -->
+             <div class="nav-dots">
+               <label for="slide1" class="dot" id="dot1"></label>
+               <label for="slide2" class="dot" id="dot2"></label>
+               <label for="slide3" class="dot" id="dot3"></label>
+             </div>
+          </div>
+        <marquee class="marquee-normal" style="font-size: 16px !important; background-color: black; color: white; padding: 10px 0;">
+    ¡No te detengas! Sigue bajando y encuentra tu próxima lectura. 
+         </marquee>                                 
+        
+            
+        <!-- OFERTAS/BOX-->
+        <div class="tabla-contenedora">
+           <div class="box box-1">          
+               <a href="Pagina10OFERTA.html"><img src="imagen/manga.png" alt="Imagen 1"></a>
+           </div>
+            <div class="box box-2">
+               <a href="Pagina10OFERTA.html"><img src="imagen/greg.png" alt="Imagen 1"></a>
+            </div>
+            <div class="box box-3">
+               <a href="Pagina10OFERTA.html"><img src="imagen/edicion.png" alt="Imagen 1"></a>
+            </div> 
+            
+        </div>
+        
+    
+    
+        <!-- CUERPO -->
+<!-- SECCIÓN DE CATEGORÍA FICCION-->
+
+<section class="seccion-categoria">
+   <div class="encabezado-categoria">
+    <h2 class="titulo-categoria">
+        <img class="icono-categoria" src="imagen/estrella.png" alt="Estrella">
+        Ficcion
+    </h2>
+    <a href="Pagina13categoria_Ficcion.html" class="btn-ver-mas">Ver más ›</a>
+   </div>
+    
+    <div class="slider-categoria">
+        <div class="track-libros">
+            <!-- Libro 1 -->
+            <div class="libro-card">
+                <img src="imagen_libros/artemisa.png" alt="Libro 1">
+                <p class="titulo-libro">Artemisa</p>
+                <p class="autor-libro">Weir, Andy</p>
+                <p class="detalles-libro">NOVA, 2017, Nuevo</p>
+                <p class="precio-libro">S/ 78.00</p>
+                <a class="btn-ver-libro" href="DETALLE_artemisa.html">Ver libro</a>
+            </div>
+            
+
+            <!-- Libro 2 -->
+            <div class="libro-card">
+                <img src="imagen_libros/mundos.png" alt="Libro 2">
+                <p class="titulo-libro">La Guerra de los Mundos</p>
+                <p class="autor-libro">H.G. Wells</p>
+                <p class="detalles-libro">Austral, 2026, Nuevo</p>
+                <p class="precio-libro">S/ 35.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+            <!-- Libro 3 -->
+            <div class="libro-card">
+                <img src="imagen_libros/historias.png" alt="Libro 3">
+                <p class="titulo-libro">Historias fantásticas</p>
+                <p class="autor-libro">Stephen King</p>
+                <p class="detalles-libro">Debolsillo, 2026, Nuevo</p>
+                <p class="precio-libro">S/ 34.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+            <!-- Libro 4 -->
+            <div class="libro-card">
+                <img src="imagen_libros/gana.png" alt="Libro 4">
+                <p class="titulo-libro">Quien pierde paga</p>
+                <p class="autor-libro">Stephen King</p>
+                <p class="detalles-libro">Austral, 2026, Nuevo</p>
+                <p class="precio-libro">S/ 53.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+             <!-- Libro 5 -->
+            <div class="libro-card">
+                <img src="imagen_libros/ficcion1.png" alt="Libro 4">
+                <p class="titulo-libro">Contrapeso</p>
+                <p class="autor-libro">Djuna</p>
+                <p class="detalles-libro">Austral, 2026, Nuevo</p>
+                <p class="precio-libro">S/ 63.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+   <!-- SECCIÓN DE CATEGORÍA NO FICCION-->
+<section class="seccion-categoria">
+   <div class="encabezado-categoria">
+    <h2 class="titulo-categoria">
+        <img class="icono-categoria" src="imagen/estrella.png" alt="Estrella">
+        No Ficcion
+    </h2>
+    <a href="Categoria_Noficcion.html" class="btn-ver-mas">Ver más ›</a>
+   </div>
+    
+    <div class="slider-categoria">
+        <div class="track-libros">
+            <!-- Libro 1 -->
+            <div class="libro-card">
+                <img src="imagen_libros/espanola.png" alt="Libro 1">
+                <p class="titulo-libro">Diccionario de la real Academia Española</p>
+                <p class="autor-libro">Real Academia Española (RAE)</p>
+                <p class="detalles-libro">Espasa, 2014, Nuevo</p>
+                <p class="precio-libro">S/ 425.00</p>
+                <a class="btn-ver-libro" href="DETALLE_diccionario-rae.html">Ver libro</a>
+            </div>
+
+            <!-- Libro 2 -->
+            <div class="libro-card">
+                <img src="imagen_libros/aniamles.png" alt="Libro 2">
+                <p class="titulo-libro">Enciclopedia de los animales</p>
+                <p class="autor-libro">Camila De La Bedoyere</p>
+                <p class="detalles-libro">Silver Dolphin Books, 2019, Nuevo</p>
+                <p class="precio-libro">S/ 91.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+             <!-- Libro 3 -->
+            <div class="libro-card">
+                <img src="imagen_libros/guerra.png" alt="Libro 3">
+                <p class="titulo-libro">Historia de la Segunda Guerra Mundial</p>
+                <p class="autor-libro">Cuenca Toribio, José Manuel</p>
+                <p class="detalles-libro">Editorial El Pirata, 2003, Nuevo</p>
+                <p class="precio-libro">S/ 60.33</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+            <!-- Libro 4 -->
+            <div class="libro-card">
+                <img src="imagen_libros/imperio.png" alt="Libro 4">
+                <p class="titulo-libro">Imperio Británico</p>                                                             
+                <p class="autor-libro">Graves, Paul</p>
+                <p class="detalles-libro">Editorial El Pirata , 1983, Nuevo</p>
+                <p class="precio-libro">S/ 39.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+            
+            <!-- Libro 5 -->
+            <div class="libro-card">
+                <img src="imagen_libros/noficcion1.png" alt="Libro 4">
+                <p class="titulo-libro">Coronavirus</p>                                                             
+                <p class="autor-libro">López Guerrero, José Antonio</p>
+                <p class="detalles-libro">Editorial El Pirata , 1983, Nuevo</p>
+                <p class="precio-libro">S/ 10.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+        </div>
+    </div>
+</section>
+   
+   
+   
+   <!-- SECCIÓN DE CATEGORÍA REVISTAS-->
+<section class="seccion-categoria">
+   <div class="encabezado-categoria">
+    <h2 class="titulo-categoria">
+        <img class="icono-categoria" src="imagen/estrella.png" alt="Estrella">
+        Revistas
+    </h2>
+    <a href="Pagina10OFERTA.html" class="btn-ver-mas">Ver más ›</a>
+   </div>
+    
+    <div class="slider-categoria">
+        <div class="track-libros">
+             <!-- Libro 1 -->
+            <div class="libro-card">
+                <img src="imagen_libros/micro.png" alt="Libro 1">
+                <p class="titulo-libro">El microrrelato</p>
+                <p class="autor-libro">Erick Rony Vásquez Guevara</p>
+                <p class="detalles-libro">Ediciones MYL, 2026, Nuevo</p>
+                <p class="precio-libro">S/ 50.00</p>
+                <a class="btn-ver-libro" href="DETALLE_microrrelato.html">Ver libro</a>
+            </div>
+
+            <!-- Libro 2 -->
+            <div class="libro-card">
+                <img src="imagen_libros/lima.png" alt="Libro 2">
+                <p class="titulo-libro">El Teatro Popular en Lima</p>
+                <p class="autor-libro">Von Bischoffshausen, Gustavo</p>
+                <p class="detalles-libro">Editorial Contrapunto, 2026, Nuevo</p>
+                <p class="precio-libro">S/ 31.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+            <!-- Libro 3 -->
+            <div class="libro-card">
+                <img src="imagen_libros/revista2.png" alt="Libro 3">
+                <p class="titulo-libro">Revista Filosofía & Co 15</p>
+                <p class="autor-libro">AA.VV.</p>
+                <p class="detalles-libro">La Galera, 2016, Nuevo</p>
+                <p class="precio-libro">S/ 17.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+            <!-- Libro 4 -->
+            <div class="libro-card">
+                <img src="imagen_libros/revista3.png" alt="Libro 4">
+                <p class="titulo-libro">Revista Filosofía & Co 12</p>
+                <p class="autor-libro">AA.VV.</p>
+                <p class="detalles-libro">Editorial El Pirata, 2017, Nuevo</p>
+                <p class="precio-libro">S/ 44.00</p>
+                <a class="btn-ver-libro" href="DETALLE_los_cerditos.html">Ver libro</a>
+            </div>
+            
+            <!-- Libro 5 -->
+            <div class="libro-card">
+                <img src="imagen_libros/revista4.png" alt="Libro 4">
+                <p class="titulo-libro">Contra la bazofia digital</p>
+                <p class="autor-libro">Lozano, Irene</p>
+                <p class="detalles-libro">Editorial El Pirata, 2017, Nuevo</p>
+                <p class="precio-libro">S/ 95.90</p>
+                <a class="btn-ver-libro" href="DETALLE_los_cerditos.html">Ver libro</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+   
+   <!-- SECCIÓN DE CATEGORÍA INFANTILES -->
+<section class="seccion-categoria">
+   <div class="encabezado-categoria">
+    <h2 class="titulo-categoria">
+        <img class="icono-categoria" src="imagen/estrella.png" alt="Estrella">
+        Infantiles
+    </h2>
+    <a href="Pagina10OFERTA.html" class="btn-ver-mas">Ver más ›</a>
+   </div>
+    
+    <div class="slider-categoria">
+        <div class="track-libros">
+            <!-- Libro 1 -->
+            <div class="libro-card">
+                <img src="imagen_libros/funciona.png" alt="Libro 1">
+                <p class="titulo-libro">Cómo funciona el mundo</p>
+                <p class="autor-libro">Vaclav Smil</p>
+                <p class="detalles-libro">Debate, 2023, Nuevo</p>
+                <p class="precio-libro">S/ 89.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+                 
+            </div>
+
+            <!-- Libro 2 -->
+            <div class="libro-card">
+                <img src="imagen_libros/dino.png" alt="Libro 2">
+                <p class="titulo-libro">Rarosaurios</p>
+                <p class="autor-libro">Bunting Philip</p>
+                <p class="detalles-libro">Editorial Contrapunto, 2026, Nuevo</p>
+                <p class="precio-libro">S/ 78.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+            <!-- Libro 3 -->
+            <div class="libro-card">
+                <img src="imagen_libros/cape.png" alt="Libro 3">
+                <p class="titulo-libro">Caperucita Roja</p>
+                <p class="autor-libro">Carles Sala i Vila</p>
+                <p class="detalles-libro">La Galera, 2016, Nuevo</p>
+                <p class="precio-libro">S/ 17.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+            <!-- Libro 4 -->
+            <div class="libro-card">
+                <img src="imagen_libros/ima1.jpg.png" alt="Libro 4">
+                <p class="titulo-libro">Los tres cerditos</p>
+                <p class="autor-libro">Bernat Cussó</p>
+                <p class="detalles-libro">Editorial El Pirata, 2017, Nuevo</p>
+                <p class="precio-libro">S/ 45.00</p>
+                <a class="btn-ver-libro" href="DETALLE_los_cerditos.html">Ver libro</a>
+            </div>
+            
+            <!-- Libro 5 -->
+            <div class="libro-card">
+                <img src="imagen_libros/infantil.png" alt="Libro 4">
+                <p class="titulo-libro">Monstruos prehistóricos</p>
+                <p class="autor-libro">Ronda, Tommaso y Olivé, Roc</p>
+                <p class="detalles-libro">Editorial El Pirata, 2017, Nuevo</p>
+                <p class="precio-libro">S/ 60.00</p>
+                <a class="btn-ver-libro" href="DETALLE_los_cerditos.html">Ver libro</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+   
+   <!-- SECCIÓN DE CATEGORÍA JUVENILES-->
+<section class="seccion-categoria">
+   <div class="encabezado-categoria">
+    <h2 class="titulo-categoria">
+        <img class="icono-categoria" src="imagen/estrella.png" alt="Estrella">
+        Juvenil
+    </h2>
+    <a href="categoria_juvenil.html" class="btn-ver-mas">Ver más ›</a>
+   </div>
+    
+    <div class="slider-categoria">
+        <div class="track-libros">
+               <!-- Libro 1 -->
+            <div class="libro-card">
+                <img src="imagen_libros/invasion.png" alt="Libro 1">
+                <p class="titulo-libro">La invasión divina</p>
+                <p class="autor-libro">Philip K. Dick</p>
+                <p class="detalles-libro">Minotauro, 2021, Nuevo</p>
+                <p class="precio-libro">S/ 124.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+            <!-- Libro 2 -->
+            <div class="libro-card">
+                <img src="imagen_libros/hambre.png" alt="Libro 2">
+                <p class="titulo-libro">Los juegos del hambre</p>
+                <p class="autor-libro">Suzanne Collins</p>
+                <p class="detalles-libro">B De Bolsillo (Ediciones B), 2022, Nuevo</p>
+                <p class="precio-libro">S/ 47.00</p>
+                <a class="btn-ver-libro" href="Pagina4DETALLE_juegos-del-hambre.html">Ver libro</a>
+            </div>
+
+            <!-- Libro 3 -->
+            <div class="libro-card">
+                <img src="imagen_libros/ana.png" alt="Libro 3">
+                <p class="titulo-libro">Ana de las tejas verdes</p>
+                <p class="autor-libro">Lucy Maud Montgomery</p>
+                <p class="detalles-libro">Duomo Ediciones, 2021, Nuevo</p>
+                <p class="precio-libro">S/ 44.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+
+            
+
+            <!-- Libro 4 -->
+            <div class="libro-card">
+                <img src="imagen_libros/olvido.png" alt="Libro 5">
+                <p class="titulo-libro">El club del olvido</p>
+                <p class="autor-libro">Alice Kellen</p>
+                <p class="detalles-libro">Planeta, 2026, Nuevo</p>
+                <p class="precio-libro">S/ 74.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+            
+            <!-- Libro 5 -->
+            <div class="libro-card">
+                <img src="imagen_libros/juvenil.png" alt="Libro 5">
+                <p class="titulo-libro">Has encontrado a Oliver</p>
+                <p class="autor-libro">Thao, Dustin</p>
+                <p class="detalles-libro">Planeta, 2026, Nuevo</p>
+                <p class="precio-libro">S/ 56.00</p>
+                <a class="btn-ver-libro">Ver libro</a>
+            </div>
+        </div>
+    </div>
+</section>
+        </div>
+
+
+        <!-- 4. FILA SUSCRIPCIÓN -->
+        <section class="fila-suscripcion">
+    <div class="suscripcion-contenido">
+        <div class="suscripcion-cabecera">
+            <img src="Cuerpo_detalle/suscribir.png" alt="Suscríbete" class="suscrip-img" width="80">
+            <div class="suscripcion-texto">
+                <h2>SUSCRÍBETE</h2>
+                <p>Recibe las mejores ofertas y novedades literarias directamente en tu correo.</p>
+            </div>
+        </div>
+        
+        <form class="suscripcion-form" action="#" method="post">
+            <img src="Cuerpo_detalle/correo.png" alt="Compartir" class="icono-compartir-input" title="Compartir suscripción">
+            <input type="email" name="email" placeholder="Introduce tu correo electrónico" required>
+            <button type="submit">Unirse</button>
+        </form>
+    </div>
+</section>
+        
+                  <!-- MAPA -->
+
+        <section class="informacion">
+        <!-- Mapa a la izquierda -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.0790724014473!2d-71.541140125626!3d-16.42081003869009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91424b5b225a7d3d%3A0xe733ad95b9aa692f!2sLIBRERIA%20VIVI%20-%20DISTRIBUCIONES%20EL%20SABER!5e0!3m2!1ses-419!2spe!4v1789099039369!5m2!1ses-419!2spe"
+            title="Ubicación de la librería"
+            allowfullscreen=""
+            loading="lazy" >
+        </iframe>
+            
+        <!-- Video a la derecha -->
+        <article class="tarjeta">
+            <video controls>
+                <source src="video/portada.mp4" type="video/mp4">
+                Tu navegador no soporta la reproducción de video.
+            </video>
+
+            <div class="tarjeta-contenido">
+                <h2>Cuanto más lees, más cosas sabrás </h2>
+            </div>
+        </article>
+    </section>
+
+                   
+        
+         <!-- PIE -->
+
+<footer class="sitio-footer">
+    <div class="footer-contenedor">
+        <div class="footer-bloque">
+            <h3>Mi Proyecto Web</h3>
+            <p>Síguenos en redes sociales:<br>
+                <a href="https://www.facebook.com/?locale=es_LA"><img src="piedepagina/facebook.png" width="30" alt="Facebook"></a>
+                <a href="https://www.instagram.com/"><img src="piedepagina/instagram.png" width="30" alt="Instagram"></a>
+                <a href="https://www.whatsapp.com/?lang=es"><img src="piedepagina/whatsapp.png" width="30" alt="WhatsApp"></a></p>
+            <p>Métodos de pago:<br><img src="piedepagina/metodoPago.png" width="100" alt="Métodos de pago"></p>
+            <p>Libro de Reclamaciones:<br><img src="piedepagina/libroReclamacion.jpg" width="100" alt="Libro de Reclamaciones"></p>
+        </div>
+        <div class="footer-bloque">
+            <h3>Mi Cuenta</h3>
+            <ul class="footer-enlaces">
+                <li><a href="Pagina6carrito.html">Mis pedidos</a></li>
+                <li><a href="Pagina10OFERTA.html">Mis deseos</a></li>
+                <li><a href="Pagina1encabezado.html">Recojo en Tienda</a></li>
+                <li><a href="Pagina7Comentarios.html">Preguntas Frecuentes</a></li>
+            </ul>
+            <h3>Sobre Nosotros</h3>
+            <ul class="footer-enlaces">
+                <li><a href="Pagina14QuienesSomos.html">Quiénes Somos</a></li>
+                <li><a href="Pagina1encabezado.html">Nuestras Tiendas</a></li>
+            </ul>
+        </div>
+        <div class="footer-bloque">
+            <h3>Contáctanos</h3>
+            <ul class="footer-enlaces">
+                <li><a href="tel:+5117411091">(01)741-1091</a></li>
+                <li><a href="Pagina1encabezado.html">Lun a Sáb de 8am a 8pm</a></li>
+                <li><a href="mailto:atencion@libroVive.com.pe">atencion@libroVive.com.pe</a></li>
+            </ul>
+            <h3>Política</h3>
+            <ul class="footer-enlaces">
+                <li><a href="#">Políticas de privacidad</a></li>
+                <li><a href="#">Políticas de Cookies</a></li>
+                <li><a href="#">Política de Cambios y Devoluciones</a></li>
+            </ul>
+        </div>
+        <div class="footer-bloque">
+            <h3>Términos y Condiciones</h3>
+            <ul class="footer-enlaces">
+                <li><a href="#">Términos y Condiciones del Usuario</a></li>
+                <li><a href="#">Términos y Condiciones Promocionales</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+ 
+         <script src="encabezado/fondo.js"></script>
+
+<script src="favoritos/favoritos.js"></script>
+<script src="carrito/carrito.js"></script>
+</body>
+</html>
