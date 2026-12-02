@@ -1,0 +1,58 @@
+.sitio-footer {
+        background-color: #004085; 
+        color: #ffffff;            
+        padding: 30px 10px;
+        margin-top: 40px; /* separa el pie del formulario */
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+   
+    }
+
+    .footer-contenedor {
+        max-width: none;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between; 
+        gap: 20px;
+    }
+
+    .footer-bloque {
+        flex: 1;
+        min-width: 200px; 
+    }
+
+    .footer-bloque h3 {
+        color: greenyellow; 
+        margin-bottom: 12px;
+        font-size: 16px;
+    }
+
+    .footer-bloque p {
+        margin: 0;
+        line-height: 1.6;
+        color: white; 
+    }
+
+    .footer-enlaces {
+        list-style: none; 
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-enlaces li {
+        margin-bottom: 8px;
+    }
+
+    .footer-enlaces a, .enlace-red {
+        color: #ffffff;
+        text-decoration: none; 
+        transition: color 0.3s ease;
+    }
+
+   
+    .footer-enlaces a:hover, .enlace-red:hover {
+        color: #007BFF;
+        text-decoration: underline;
+    }
+

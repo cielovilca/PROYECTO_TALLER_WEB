@@ -1,0 +1,210 @@
+.grilla-libros {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
+    justify-items: center;
+    gap: 40px 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.tarjeta-libro {
+    background-color: #ffffff;
+    padding: 20px; 
+    border: 1px solid #e2e8f0; 
+    border-radius: 8px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.tarjeta-libro:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.box-imagen {
+    height: 220px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+
+.box-imagen img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+.titulo-libro {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222222;
+    margin: 0 0 8px 0;
+    line-height: 1.35;
+    height: 42px; 
+    overflow: hidden;
+}
+
+.autor-libro {
+    font-size: 15px;
+    color: #666666;
+    margin: 0 0 8px 0;
+}
+
+.detalles-libro {
+    font-size: 15px;
+    color: #777777;
+    margin: 0 0 15px 0;
+    line-height: 1.35;
+}
+
+.box-precio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.descuento-flag {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 3px;
+}
+
+.descuento-flag.rojo {
+    background-color: #d0021b;
+}
+
+.descuento-flag.amarillo {
+    background-color: #f5a623;
+}
+
+.precios {
+    text-align: right;
+}
+
+.precio-viejo {
+    display: block;
+    font-size: 13px;
+    color: #999999;
+    text-decoration: line-through;
+    margin-bottom: 2px;
+}
+
+.precio-nuevo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #004080;
+}
+
+
+.btn-ver-libro {
+    width: 100%;
+    padding: 11px;
+    background-color: #002b55;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-ver-libro:hover {
+    background-color: #166534; 
+}
+
+@media screen and (max-width: 992px) {
+    .grilla-libros {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 20px;
+        padding: 25px 15px;
+    }
+    
+    .tarjeta-libro {
+        padding: 18px;
+    }
+    
+    .box-imagen {
+        height: 200px;
+    }
+    
+    .titulo-libro {
+        font-size: 17px;
+        height: 40px;
+    }
+    
+    .autor-libro,
+    .detalles-libro {
+        font-size: 14px;
+    }
+    
+    .precio-nuevo {
+        font-size: 17px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .grilla-libros {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px 15px;
+        max-width: 400px;
+    }
+    
+    .tarjeta-libro {
+        padding: 15px;
+    }
+    
+    .box-imagen {
+        height: 250px;
+        margin-bottom: 12px;
+    }
+    
+    .titulo-libro {
+        font-size: 18px;
+        height: auto;
+    }
+    
+    .autor-libro {
+        font-size: 14px;
+    }
+    
+    .detalles-libro {
+        font-size: 14px;
+        margin-bottom: 12px;
+    }
+    
+    .box-precio {
+        margin-bottom: 12px;
+    }
+    
+    .descuento-flag {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+    
+    .precio-viejo {
+        font-size: 12px;
+    }
+    
+    .precio-nuevo {
+        font-size: 18px;
+    }
+    
+    .btn-ver-libro {
+        padding: 12px;
+        font-size: 14px;
+    }
+}

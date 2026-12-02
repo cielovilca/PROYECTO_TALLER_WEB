@@ -1,0 +1,323 @@
+
+/* Reset limitado al encabezado (antes era * y afectaba a todo el sitio) */
+.main-header, .main-header * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header-container {
+    max-width: none;
+    margin: 0 auto;
+    padding: 0 15px;
+
+}
+
+
+.top-bar {
+    background-color: #002244; /* Azul muy oscuro */
+    color: #fff;
+    font-size: 12px;
+    padding: 8px 0;
+}
+
+.top-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-links a, .top-user a {
+    color: #ccc;
+    text-decoration: none;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.top-links a:hover, .top-user a:hover {
+    color: #a4d936; /* Verde al pasar el mouse */
+}
+
+.highlight-link {
+    color: #a4d936 !important;
+    font-weight: bold;
+}
+
+
+.main-bar {
+    background-color: #a4d936; /* TU VERDE CARACTERÍSTICO */
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.main-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+
+
+.search-container {
+    flex-grow: 1;
+    max-width: 600px;
+    display: flex;
+    background: #fff;
+    border-radius: 4px;
+    overflow: hidden;
+    height: 45px;
+}
+
+.search-container input {
+    width: 100%;
+    border: none;
+    padding: 0 15px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-btn {
+    background-color: #003366; /* Azul del logo para el botón */
+    color: white;
+    border: none;
+    padding: 0 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.search-btn:hover {
+    background-color: #002244;
+}
+
+/* Botones de acción derecha */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #ff4444;
+    color: white;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.account-btn {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.account-btn:hover {
+    background-color: #002244;
+}
+
+/* ---  NAV BAR (Azul Oscuro) --- */
+.nav-bar {
+    background-color: #003366; /* Azul secundario de tu marca */
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    height: 45px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    transition: background 0.3s;
+}
+
+.nav-links li a:hover, .nav-links li a.active {
+    background-color: rgba(255,255,255,0.1);
+    color: #a4d936; /* Texto verde al hover */
+}
+
+.tag-off {
+    background-color: #ff4444;
+    font-size: 10px;
+    padding: 2px 4px;
+    border-radius: 3px;
+    margin-left: 5px;
+}
+
+.icono{
+    display:flex; 
+    align-items:center; 
+    gap:20px; 
+    color:#1e3a8a; 
+    font-size:22px;
+justify-content: space-around
+}
+
+
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1;
+}
+
+/* LIBROVIVE - Letra grande y gruesa */
+.brand-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 39px;       /* Tamaño grande  */
+    font-weight: 900;      /* Extra grueso */
+    margin: 0;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+}
+
+.brand-libro { color: #004685; } /* Azul oscuro */
+.brand-vive  { color: white; } /* Verde */
+
+/* LIBRERÍA ONLINE - Letra pequeña debajo */
+.tagline {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #004685;
+    letter-spacing: 2px;
+    margin-top: 4px;
+    text-transform: uppercase;
+}
+
+/* Contenedor del subtítulo con las líneas */
+.tagline-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; /* Espacio entre el texto y las líneas */
+    margin-top: 5px;
+}
+
+/* Las líneas laterales */
+.tagline-line {
+    height: 2px;          /* Grosor de la línea */
+    width: 30px;          /* Largo de la línea (ajustable) */
+    background-color: #004685; /* Color azul oscuro del logo */
+    display: block;
+}
+
+/* El texto LIBRERÍA ONLINE */
+.tagline-text {
+    font-family: 'Montserrat', sans-serif; /* O la fuente que uses */
+    font-size: 11px;
+    font-weight: 700;
+    color: #004685;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    white-space: nowrap; /* Evita que el texto se rompa en dos líneas */
+}
+.logo-completo {
+    display: flex;             /* Pone los elementos uno al lado del otro */
+    align-items: center;       /* Los centra verticalmente (que no queden chuecos) */
+    justify-content: center;   /* Centra todo el bloque horizontalmente si hay espacio */
+    gap: 15px;                 /* Espacio exacto entre el dibujo del libro y las letras */
+    text-decoration: none;     /* Quita subrayados si usas un enlace <a> */
+}
+
+/* ===== Elementos del encabezado (antes eran estilos en línea) ===== */
+.logo-libro {
+    height: 90px;
+    width: auto;
+}
+
+.icono img {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+.icono img:hover {
+    transform: scale(1.15) rotate(-4deg);
+}
+
+.icono .ico-corazon { width: 40px; height: 40px; }
+.icono .ico-carrito { width: 60px; height: 60px; }
+
+.saludo {
+    display: block;
+    text-align: center;
+    line-height: 1.2;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.saludo-hola {
+    display: block;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.saludo-texto {
+    display: block;
+    font-size: 16px;
+}
+
+.saludo:hover .saludo-texto {
+    text-decoration: underline;
+}
+
+.menu-icono {
+    margin-right: 6px;
+}
+
+/* ===== Encabezado adaptable ===== */
+@media (max-width: 1000px) {
+    .main-content {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .search-container {
+        order: 3;
+        flex-basis: 100%;
+        max-width: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .logo-libro { height: 60px; }
+    .brand-name { font-size: 28px; }
+    .tagline-line { width: 14px; }
+    .saludo { display: none; }
+    .icono { gap: 10px; }
+    .icono img { width: 34px; height: 34px; }
+    .icono .ico-corazon { width: 28px; height: 28px; }
+    .icono .ico-carrito { width: 40px; height: 40px; }
+    .nav-links {
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}

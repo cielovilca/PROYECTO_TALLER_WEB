@@ -1,0 +1,314 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    justify-content: space-around
+
+}
+
+
+.top-bar {
+    background-color: #002244; /* Azul muy oscuro */
+    color: #fff;
+    font-size: 12px;
+    padding: 8px 0;
+}
+
+.top-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-links a, .top-user a {
+    color: #ccc;
+    text-decoration: none;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.top-links a:hover, .top-user a:hover {
+    color: #a4d936; /* Verde al pasar el mouse */
+}
+
+.highlight-link {
+    color: #a4d936 !important;
+    font-weight: bold;
+}
+
+
+.main-bar {
+    background-color: #a4d936; /* TU VERDE CARACTERÍSTICO */
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.main-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+
+
+.search-container {
+    flex-grow: 1;
+    max-width: 600px;
+    display: flex;
+    background: #fff;
+    border-radius: 4px;
+    overflow: hidden;
+    height: 45px;
+}
+
+.search-container input {
+    width: 100%;
+    border: none;
+    padding: 0 15px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-btn {
+    background-color: #003366; /* Azul del logo para el botón */
+    color: white;
+    border: none;
+    padding: 0 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.search-btn:hover {
+    background-color: #002244;
+}
+
+/* Botones de acción derecha */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+
+.badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #ff4444;
+    color: white;
+    font-size: 10px;
+    padding: 2px 5px;
+    border-radius: 50%;
+}
+
+.account-btn {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.account-btn:hover {
+    background-color: #002244;
+}
+
+/* ---  NAV BAR (Azul Oscuro) --- */
+.nav-bar {
+    background-color: #003366; /* Azul secundario de tu marca */
+    color: white;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    height: 45px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    transition: background 0.3s;
+}
+
+.nav-links li a:hover, .nav-links li a.active {
+    background-color: rgba(255,255,255,0.1);
+    color: #a4d936; /* Texto verde al hover */
+}
+
+.tag-off {
+    background-color: #ff4444;
+    font-size: 10px;
+    padding: 2px 4px;
+    border-radius: 3px;
+    margin-left: 5px;
+}
+
+.icono{
+    display:flex; 
+    align-items:center; 
+    gap:20px; 
+    color:#1e3a8a; 
+    font-size:22px;
+justify-content: space-around
+}
+
+
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1;
+}
+
+/* LIBROVIVE - Letra grande y gruesa */
+.brand-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 39px;       /* Tamaño grande  */
+    font-weight: 900;      /* Extra grueso */
+    margin: 0;
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+}
+
+.brand-libro { color: #004685; } /* Azul oscuro */
+.brand-vive  { color: white; } /* Verde */
+
+/* LIBRERÍA ONLINE - Letra pequeña debajo */
+.tagline {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #004685;
+    letter-spacing: 2px;
+    margin-top: 4px;
+    text-transform: uppercase;
+}
+
+/* Contenedor del subtítulo con las líneas */
+.tagline-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; /* Espacio entre el texto y las líneas */
+    margin-top: 5px;
+}
+
+/* Las líneas laterales */
+.tagline-line {
+    height: 2px;          /* Grosor de la línea */
+    width: 30px;          /* Largo de la línea (ajustable) */
+    background-color: #004685; /* Color azul oscuro del logo */
+    display: block;
+}
+
+/* El texto LIBRERÍA ONLINE */
+.tagline-text {
+    font-family: 'Montserrat', sans-serif; /* O la fuente que uses */
+    font-size: 11px;
+    font-weight: 700;
+    color: #004685;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    white-space: nowrap; /* Evita que el texto se rompa en dos líneas */
+}
+.logo-completo {
+    display: flex;             /* Pone los elementos uno al lado del otro */
+    align-items: center;       /* Los centra verticalmente (que no queden chuecos) */
+    justify-content: center;   /* Centra todo el bloque horizontalmente si hay espacio */
+    gap: 15px;                 /* Espacio exacto entre el dibujo del libro y las letras */
+    text-decoration: none;     /* Quita subrayados si usas un enlace <a> */
+}
+
+
+
+/* ubicacion*/
+
+.informacion {
+            display: flex;
+            flex-direction: row; /* Alinea los elementos horizontalmente */
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px; /* Espacio entre el mapa y la tarjeta */
+            padding: 20px;
+            border: 2px solid #e0e0e0; /* Borde del cuadro */
+            border-radius: 12px; /* Bordes redondeados */
+            background-color: #f9f9f9; /* Color de fondo suave */
+            max-width: 1200px;
+            margin: 0 auto; /* Centra el cuadro en la página */
+            box-sizing: border-box;
+        }
+
+        /* Estilo para el mapa */
+        .informacion iframe {
+            flex: 1; /* Ocupa el 50% del espacio disponible */
+            width: 100%;
+            height: 300px;
+            border-radius: 8px;
+            border: 0;
+        }
+
+        /* Estilo para la tarjeta del video */
+        .tarjeta {
+            flex: 1; /* Ocupa el otro 50% del espacio */
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave */
+        }
+
+        .tarjeta video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .tarjeta-contenido {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .tarjeta-contenido h2 {
+            margin: 0;
+            color: #333;
+            font-size: 1.5rem;
+        }
+
+        /* Diseño responsivo: en pantallas pequeñas (celulares), se apilan uno sobre otro */
+        @media (max-width: 768px) {
+            .informacion {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .informacion iframe, 
+            .tarjeta {
+                width: 100%;
+                max-width: 100%;
+            }
+        }

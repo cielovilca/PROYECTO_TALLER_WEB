@@ -1,0 +1,279 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #eef5da;         /* verde lima muy claro, de la familia del encabezado */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;                 /* el pie queda abajo aunque haya poco contenido */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* El reinicio de márgenes solo afecta al carrito (no al encabezado ni al pie) */
+.cart-container * {
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+}
+
+/* con poco contenido, el pie igual queda al fondo de la ventana */
+body > .sitio-footer {
+  margin-top: auto;
+}
+
+/* Contenedor Principal */
+.cart-container {
+  background-color: #a4d936;         /* verde del encabezado */
+  width: calc(100% - 20px);          /* borde lateral mínimo: 10px a cada lado */
+  margin: 16px auto 40px;            /* 40px de separación con el pie */
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.page-title {
+  font-size: 1.5rem;
+  color: #003366;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.highlight-green {
+  color: #004685;
+}
+
+.summary-card .highlight-green {
+  color: #adff2f;                    /* verde de los títulos del pie */
+}
+
+/* Grid/Layout */
+.cart-layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.cart-items {
+  flex: 2;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 16px 20px 18px;
+}
+
+.summary-card {
+  flex: 1;
+  background-color: #004085;         /* azul del pie de página */
+  border: 1px solid #003366;
+  border-radius: 10px;
+  padding: 20px;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Tabla de productos */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.cart-table th {
+  text-align: left;
+  font-size: 0.85rem;
+  color: #004685;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #a4d936;
+}
+
+.cart-table td {
+  padding: 16px 0;
+  border-bottom: 1px solid #e3ecd0;
+  font-size: 0.88rem;
+  color: #1a1a1a;
+  vertical-align: middle;
+}
+
+.product-flex {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Portada del libro */
+.book-cover {
+  height: 80px;
+  width: auto;
+  max-width: 80px;
+  border-radius: 3px;
+  box-shadow: 2px 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+.book-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.book-author {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.book-title {
+  font-weight: 600;
+  color: #003366;
+}
+
+.quantity input {
+  width: 50px;
+  height: 36px;
+  text-align: center;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+}
+
+.quantity input:focus {
+  border-color: #004685;
+}
+
+.price, .subtotal {
+  font-weight: 500;
+}
+
+/* Enlace seguir comprando */
+.btn-continue {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #004685;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.btn-continue:hover {
+  text-decoration: underline;
+  color: #3f7d00;
+}
+
+.arrow-icon {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+}
+
+/* Resumen de compra */
+.summary-title {
+  font-size: 1.1rem;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  color: #dbeaff;
+  margin-bottom: 12px;
+}
+
+.summary-row.total {
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  padding-top: 12px;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 1rem;
+}
+
+.total-price {
+  color: #adff2f;
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: #a4d936;
+  color: #003366;
+  border: none;
+  padding: 12px 0;
+  border-radius: 25px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+  background-color: #ffffff;
+}
+
+/* Footer */
+.main-footer {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 0.78rem;
+  color: #6b7280;
+  width: 100%;
+  max-width: 900px;
+}
+
+.main-footer p {
+  margin-bottom: 6px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.link-green {
+  color: #10b981;
+  text-decoration: underline;
+}
+
+.footer-links span {
+  color: #d1d5db;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cart-layout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cart-items {
+    min-width: 0;
+    overflow-x: auto;
+  }
+  .summary-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .cart-container {
+    padding: 16px;
+  }
+  .cart-table th {
+    padding-right: 8px;
+    font-size: 0.75rem;
+  }
+  .cart-table td {
+    padding-right: 8px;
+    font-size: 0.8rem;
+  }
+  .book-cover {
+    height: 64px;
+    max-width: 64px;
+  }
+  .quantity input {
+    width: 44px;
+  }
+}

@@ -1,0 +1,249 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8fafc;
+    color: #333333;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+
+.contenedor-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+ PRINCIPIOS DE FLEXBOX
+   ========================================================================== */
+.encabezado-editorial {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 25px;
+}
+
+.encabezado-editorial h2 {
+    font-size: 20px;
+    font-weight: normal;
+    color: #444444;
+    margin: 0;
+}
+
+.encabezado-editorial h2 strong {
+    color: #004080;
+}
+
+.ordenar-box label {
+    font-size: 15px;
+    color: #555555;
+    margin-right: 8px;
+}
+
+.ordenar-box select {
+    padding: 8px 14px;
+    font-size: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    background-color: #ffffff;
+}
+
+.barra-filtros {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.label-filtro {
+    font-size: 15px;
+    font-weight: bold;
+    color: #333333;
+}
+
+/* ==========================================================================
+TRANSICIONES Y ANIMACIONES CSS
+   ========================================================================== */
+.btn-filtro {
+    padding: 9px 20px;
+    font-size: 14px;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+}
+
+.btn-filtro:hover {
+    background-color: #f1f5f9;
+}
+
+.btn-filtro.activo {
+    background-color: #e8f0fe;
+    border-color: #004080;
+    color: #004080;
+    font-weight: bold;
+}
+
+@keyframes efectoPulso {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.badge-rapido-top {
+    background-color: #d0021b;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 6px 14px;
+    border-radius: 15px;
+    margin-left: 10px;
+    animation: efectoPulso 2s infinite;
+}
+
+/* ==========================================================================
+ PRINCIPIOS DE GRID LAYOUT 
+   ========================================================================== */
+.grilla-libros {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); 
+    gap: 25px; 
+}
+
+
+.tarjeta-libro {
+    background-color: #ffffff;
+    padding: 20px; 
+    border: 1px solid #e2e8f0; 
+    border-radius: 8px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.tarjeta-libro:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.box-imagen {
+    height: 220px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+
+.box-imagen img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+
+.titulo-libro {
+    font-size: 18px;
+    font-weight: bold;
+    color: #222222;
+    margin: 0 0 8px 0;
+    line-height: 1.35;
+    height: 42px; 
+    overflow: hidden;
+}
+
+.autor-libro {
+    font-size: 15px;
+    color: #666666;
+    margin: 0 0 8px 0;
+}
+
+.detalles-libro {
+    font-size: 15px;
+    color: #777777;
+    margin: 0 0 15px 0;
+    line-height: 1.35;
+}
+
+.box-precio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.descuento-flag {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 3px;
+}
+
+.descuento-flag.rojo {
+    background-color: #d0021b;
+}
+
+.descuento-flag.amarillo {
+    background-color: #f5a623;
+}
+
+.precios {
+    text-align: right;
+}
+
+.precio-viejo {
+    display: block;
+    font-size: 13px;
+    color: #999999;
+    text-decoration: line-through;
+    margin-bottom: 2px;
+}
+
+.precio-nuevo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #004080;
+}
+
+
+.btn-ver-libro {
+    width: 100%;
+    padding: 11px;
+    background-color: #002b55;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-ver-libro:hover {
+    background-color: #166534; 
+}
+
+/* ==========================================================================
+ DISEÑO RESPONSIVO
+   ========================================================================== */
+@media (max-width: 768px) {
+    .encabezado-editorial, 
+    .barra-filtros {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .grilla-libros {
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 20px;
+    }
+}
+.btn-ver-libro { display:block; box-sizing:border-box; text-align:center; text-decoration:none; }

@@ -1,0 +1,142 @@
+.columna-portada{
+  width: 240px;                       /* Ancho de la tarjeta */                  
+  background-color: #ffffff;          /* Fondo blanco */
+  border: 1px solid #e0e0e0;          /* Contorno o borde fino */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Sombra elegante */
+  margin-left: 45px ;
+  margin-top: 45px;  
+  text-align: center;
+  
+  } 
+
+
+.imagen-portada{
+  width: 240px;  /*ancho*/
+  height: 350px; /*largo*/
+  object-fit: cover; 
+  
+}
+.fila p{
+    margin: 0  
+}
+.etiqueta {
+  width: 110px;
+  color: grey;
+  
+}
+.fila  {
+  display: flex;
+  margin-bottom: 6px; 
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}
+
+
+
+.detalles2 .precio {
+    font-size: 26px;
+    font-weight: bold;
+    color: #2d6a4f; 
+    margin: 10px 0;
+}
+
+.detalles2 .btn-carrito {
+    background-color: #2d6a4f; 
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: auto; 
+    margin-bottom: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.detalles2 .btn-carrito:hover {
+    background-color: lightgreen; 
+
+.opciones-horizontal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px; 
+    margin-bottom: 20px;
+}
+
+.opcion-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #1b365d; 
+    font-size: 14px;
+}
+
+.opcion-item img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+.detalles2 a.btn-carrito { text-decoration:none; box-sizing:border-box; }
+
+@media screen and (max-width: 992px) {
+    .columna-portada {
+        width: 220px;
+        margin-left: 20px;
+        margin-top: 30px;
+    }
+    
+    .imagen-portada {
+        width: 220px;
+        height: 320px;
+    }
+    
+    .opciones-horizontal {
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .columna-portada {
+        width: 100%;
+        max-width: 300px;
+        margin: 20px auto;
+        box-sizing: border-box;
+    }
+    
+    .imagen-portada {
+        width: 100%;
+        height: 300px;
+    }
+    
+    .detalles2 .precio {
+        font-size: 22px;
+    }
+    
+    .detalles2 .btn-carrito {
+        width: 100%;
+        padding: 12px 20px;
+        font-size: 15px;
+    }
+    
+    .opciones-horizontal {
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 15px;
+    }
+    
+    .opcion-item {
+        font-size: 13px;
+    }
+    
+    .etiqueta {
+        width: 90px;
+    }
+    
+    .fila {
+        font-size: 11px;
+    }
+}

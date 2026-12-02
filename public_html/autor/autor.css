@@ -1,0 +1,287 @@
+ /* navegacion */
+        .breadcrumb {
+            margin: 22px 0 20px 0;
+            font-size: 14px;
+            color: #333333;
+        }
+
+        .breadcrumb a {
+            color: #333333;
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            color: #00b050;
+            text-decoration: underline;
+        }
+
+        .breadcrumb span {
+            margin: 0 5px;
+            color: #777777;
+        }
+
+        .breadcrumb strong {
+            color: #111111;
+        }
+
+
+        /* estilos body */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+            margin: 0;
+        }
+
+
+        /* seccion autor */
+        .autor-seccion-principal {
+            background-color: rgba(57, 255, 20, 0.2);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+
+        /* foto */
+        .autor-foto-contenedor {
+            flex-shrink: 0;
+        }
+
+
+        /* foto autor */
+        .autor-foto {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            object-position: center 20%;
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
+
+        /* titulo autor */
+        .biografia-contenido h1 {
+            color: #00b050;
+            margin-top: 0;
+        }
+
+
+        /* control boton */
+        .checkbox-truncar {
+            display: none;
+        }
+
+        .biografia-texto .texto-oculto {
+            display: none;
+        }
+
+
+        /* boton ver mas */
+        .ver-mas-link {
+            color: #003366;
+            font-weight: bold;
+            cursor: pointer;
+            margin-left: 5px;
+        }
+
+        .ver-mas-link::before {
+            content: "Ver más";
+        }
+
+        .checkbox-truncar:checked + .biografia-texto .texto-oculto {
+            display: inline;
+        }
+
+        .checkbox-truncar:checked + .biografia-texto .ver-mas-link::before {
+            content: "Ver menos";
+        }
+
+
+        /* libros titulo */
+        .seccion-libros-titulo {
+            font-size: 1.5rem;
+            color: #003366;
+            margin: 40px 0 20px 0;
+            font-weight: bold;
+        }
+
+
+        /* linea de divison */
+        .divisor {
+            border: none;
+            border-top: 1px solid #e5e5e5;
+            margin: 25px 0;
+        }
+
+
+        /* info */
+        .info-libros {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .cantidad-libros {
+            margin: 0;
+            color: #555555;
+            font-size: 16px;
+        }
+
+        .cantidad-libros strong {
+            color: #222222;
+        }
+
+
+        /* ordenar opciones */
+        .ordenar {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .ordenar label {
+            color: #555555;
+            font-size: 16px;
+        }
+
+        .ordenar select {
+            padding: 8px 12px;
+            border: 1px solid #d9dfe5;
+            border-radius: 8px;
+            background-color: white;
+            color: #444444;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+
+        .seccion-categoria {
+    width: 100%;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+}
+
+.titulo-categoria {
+    text-align: center;
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 30px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+/* --- El Contenedor Deslizante --- */
+.slider-categoria {
+    width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+.slider-categoria::-webkit-scrollbar {
+    display: none;
+}
+
+/* --- La Pista de Libros (Centrada y amplia) --- */
+.track-libros {
+    display: flex;
+    justify-content: center; /* Centra las tarjetas horizontalmente si hay espacio */
+    align-items: center;
+    gap: 30px; /* Mayor espacio entre tarjetas */
+    max-width: 1300px;
+    margin: 0 auto; /* Centra todo el bloque en la página web */
+    padding: 10px;
+}
+
+/* --- Tarjeta Individual de cada Libro (Más ancha y amplia) --- */
+.libro-card {
+    flex: 0 0 auto;
+    width: 250px;   /* Aumentado de 180px a 250px para que ocupe más espacio */
+    scroll-snap-align: start;
+    
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* Efecto al pasar el mouse sobre un libro */
+.libro-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+}
+
+/* Imagen del libro (Más amplia y proporcionada) */
+.libro-card img {
+    width: 100%;
+    height: 320px; /* Aumentado proporcionalmente para la nueva tarjeta */
+    object-fit: cover;
+            object-position: center 20%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Textos del libro */
+.titulo-libro {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+    margin: 8px 0;
+    font-family: Arial, sans-serif;
+}
+
+.autor-libro {
+    font-size: 15px;
+    color: #666666;
+    margin: 0 0 8px 0;
+    font-family: Arial, sans-serif;
+}
+
+.detalles-libro {
+    font-size: 14px;
+    color: #777777;
+    margin: 0 0 12px 0;
+    line-height: 1.4;
+    font-family: Arial, sans-serif;
+}
+
+.precio-libro {
+    font-size: 18px;
+    color: #e74c3c;
+    font-weight: bold;
+    margin: 0 0 15px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Botón "Ver libro" */
+.btn-ver-libro {
+    width: 100%;
+    padding: 12px;
+    background-color: #002b55;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-ver-libro:hover {
+    background-color: #166534;
+}
+.btn-ver-libro { display:block; box-sizing:border-box; text-align:center; text-decoration:none; }

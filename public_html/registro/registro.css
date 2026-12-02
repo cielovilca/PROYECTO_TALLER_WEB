@@ -1,0 +1,33 @@
+body {color: black; background-color: gray; margin: 0;}
+
+.container {background-color: white; text-align: left; padding: 20px; border: 2px solid dimgray; border-radius: 10px; box-sizing: border-box; width: calc(100% - 20px); margin: 20px auto 0;}
+
+#registro h1 {color: blue; font-size: 150%; text-align: center;}
+#login h1 {color: blue; font-size: 150%; text-align: center;}
+
+.section-title {color: green; font-size: 100%;}
+
+.verde {color: green;}
+
+p {color: black;}
+
+input {background-color: white; color: black; padding: 6px; border: 1px solid gray; border-radius: 4px;}
+
+a.boton {background-color: green; color: white; font-size: 100%; padding: 10px; border: 1px solid green; border-radius: 6px; text-align: center;}
+
+a.enlace {color: blue;}
+
+.form-table td {min-width: 150px; padding: 6px;}
+
+
+#contacto {background-color: gray;}
+
+#contacto p {color: black; font-size: 100%;}
+
+#contacto input {background-color: whitesmoke; color: gray;}
+
+#contacto .form-table td {min-width: 180px;}
+
+#mensaje {min-width: 300px;}
+
+a.boton-negro {background-color: black; color: white; font-size: 100%; padding: 10px; border: 1px solid black; border-radius: 6px;}
