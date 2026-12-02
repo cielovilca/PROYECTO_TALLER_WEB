@@ -1,0 +1,47 @@
+table {
+    width: 100%; /*ancho*/
+    height: 100%; /*alto*/
+    border-collapse: collapse; /*elimnar los espacios entre celdas*/
+     
+}
+
+html, body{
+    margin: 0;
+    height: 100%;   
+}
+img{
+    max-width: 100%;
+    height: auto;
+    display:  block;
+    
+}
+
+@media (max-width: 480px) {
+    
+    .brand-name {
+        font-size: 1.2rem;
+    }
+    
+    .icono {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    input[type="email"], 
+    input[type="password"] {
+        width: 90%;
+        padding: 12px;
+        font-size: 16px;
+        margin: 10px auto;
+        display: block;
+    }
+
+    .boton {
+        width: 90%;
+        margin: 15px auto;
+        display: block;
+        text-align: center;
+        padding: 12px;
+    }
+}

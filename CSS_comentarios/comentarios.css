@@ -1,0 +1,312 @@
+.book-comments {
+  max-width: 97%;
+  margin: 2rem auto;
+  padding: 2rem 1.5rem;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  color: #2b2b2b;
+  background: #e8f5e9;   /* Verde claro suave */
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.comments-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #2e7d32; /* ✅ Cambiado a verde */
+}
+
+.comments-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: darkblue;
+  margin: 0 0 .3rem;
+  letter-spacing: .5px;
+}
+
+.comments-subtitle {
+  color: darkblue;
+  font-style: italic;
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* ---------- Lista de comentarios ---------- */
+
+.comment {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 1rem 1.5rem;
+    
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    
+    cursor: pointer;
+    outline: none; 
+    
+    transition-property: transform, box-shadow, background-color;
+    transition-duration: 0.5s;
+    transition-timing-function: cubic-bezier(0.34, 1.56, 0.64, 1); 
+}
+
+.comment-avatar {
+    grid-row: 1 / -1;
+    align-self: start;
+}
+
+.comment-avatar img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f0f0f0;
+}
+
+.comment-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.comment-author {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.comment-date {
+    font-size: 0.85rem;
+    color: #888;
+}
+
+.comment-book {
+    background-color: #f1f8e9; /* ✅ Cambiado de beige a verde muy clarito */
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    color: #555;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.book-title {
+    color: #2e7d32; /* ✅ Cambiado a verde */
+}
+
+.rating {
+    color: #FFD700; /* ✅ Estrellas doradas */
+    margin-left: auto; 
+}
+
+.comment-text {
+    margin: 0;
+    line-height: 1.6;
+    color: #444;
+}
+
+.comment-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.action-btn {
+    background: none;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 0.4rem 0.8rem;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #666;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.action-btn:hover {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.action-btn.liked {
+    color: #e11d48;
+    border-color: #fda4af;
+    background-color: #fff1f2;
+}
+
+/* ============================================
+   ESTADO "CLICK" (FOCUS) - EFECTO ZOOM
+   ============================================ */
+.comment:focus {
+    transform: scale(1.05); 
+    box-shadow: 0 12px 24px rgba(46, 125, 50, 0.15); /* ✅ Sombra verde */
+    background-color: #ffffff;
+    border-color: #2e7d32; /* ✅ Borde verde */
+}
+
+.comment:active {
+    transform: scale(0.98); 
+    transition-duration: 0.1s;
+}
+
+/* ---------- Formulario ---------- */
+.comment-form-wrapper {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 2px solid #2e7d32; /* ✅ Cambiado a verde */
+}
+
+.form-title {
+  font-size: 1.4rem;
+  color: #2e7d32; /* ✅ Cambiado a verde */
+  margin: 0 0 1.2rem;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+}
+
+.form-group label {
+  font-size: .9rem;
+  color: #2e7d32; /* ✅ Cambiado a verde */
+  font-weight: 600;
+}
+
+.form-group select,
+.form-group textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: .7rem .9rem;
+  border: 1px solid #a5d6a7; /* ✅ Borde verde clarito */
+  border-radius: 6px;
+  background: #fff;
+  color: #2b2b2b;
+  resize: vertical;
+  transition: border-color .2s;
+}
+
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2e7d32; /* ✅ Borde verde al enfocar */
+}
+
+/* ---------- Rating input ---------- */
+.rating-input {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: .2rem;
+}
+
+.rating-input input {
+  display: none;
+}
+
+.rating-input label {
+  font-size: 1.8rem;
+  color: #e0e0e0; /* ✅ Estrellas inactivas en gris claro */
+  cursor: pointer;
+  transition: color .15s;
+}
+
+.rating-input input:checked ~ label,
+.rating-input label:hover,
+.rating-input label:hover ~ label {
+  color: #FFD700; /* ✅ Estrellas activas/hover en dorado */
+}
+
+/* ---------- Botón enviar ---------- */
+.submit-btn {
+  align-self: flex-start;
+  background: #2e7d32; /* ✅ Botón verde */
+  color: #ffffff;
+  border: none;
+  padding: .8rem 1.8rem;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: .5px;
+  transition: background .2s, transform .1s;
+}
+
+.submit-btn:hover {
+  background: #1b5e20; /* ✅ Verde más oscuro para el hover */
+}
+
+.submit-btn:active {
+  transform: scale(.98);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+    .comment {
+        grid-template-columns: 1fr; 
+        grid-template-areas: 
+            "avatar"
+            "meta"
+            "book"
+            "text"
+            "actions";
+        text-align: center;
+    }
+    
+    .comment-avatar {
+        grid-row: auto;
+        margin: 0 auto;
+    }
+    
+    .comment-meta, .comment-book, .comment-actions {
+        justify-content: center;
+    }
+    
+    .rating {
+        margin-left: 0;
+        margin-top: 0.5rem;
+        width: 100%;
+    }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+    .comment {
+        grid-template-columns: 1fr; /* Una sola columna */
+        grid-template-areas: 
+            "avatar"
+            "meta"
+            "book"
+            "text"
+            "actions";
+        text-align: center;
+    }
+    
+    .comment-avatar {
+        grid-row: auto;
+        margin: 0 auto;
+    }
+    
+    .comment-meta, .comment-book, .comment-actions {
+        justify-content: center;
+    }
+    
+    .rating {
+        margin-left: 0;
+        margin-top: 0.5rem;
+        width: 100%;
+    }
+}

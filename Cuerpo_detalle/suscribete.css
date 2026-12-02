@@ -1,0 +1,147 @@
+/* =========================================
+   ESTILOS PARA LA SECCIÓN DE SUSCRIPCIÓN
+   ========================================= */
+
+.fila-suscripcion td.suscrip {
+    background-color: #e8f5e9; 
+    border-top: 2px solid #a5d6a7;
+    border-bottom: 2px solid #a5d6a7;
+    padding: 30px 20px;
+}
+
+.suscripcion-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.suscripcion-texto h2 {
+    margin: 0;
+    color: #1e3d59; 
+    font-size: 24px;
+}
+
+.suscripcion-texto p {
+    margin: 5px 0 0;
+    color: #555555;
+    font-size: 14px;
+}
+
+.suscripcion-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icono-compartir-input {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.icono-compartir-input:hover {
+    transform: scale(1.1);
+}
+
+.suscripcion-form input[type="email"] {
+    padding: 10px 15px;
+    width: 260px;
+    border: 1px solid #1e3d59; 
+    border-radius: 4px;
+    outline: none;
+    background-color: #ffffff; 
+    color: #333333;
+}
+
+.suscripcion-form input[type="email"]::placeholder {
+    color: #888888;
+}
+
+.suscripcion-form button {
+    background-color: #2e7d32; 
+    color: #ffffff; 
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.suscripcion-form button:hover {
+    background-color: #1e3d59; 
+}
+
+/* Tablet */
+@media screen and (max-width: 992px) {
+    .fila-suscripcion td.suscrip {
+        padding: 25px 15px;
+    }
+    
+    .suscripcion-texto h2 {
+        font-size: 22px;
+    }
+    
+    .suscripcion-texto p {
+        font-size: 13px;
+    }
+    
+    .suscripcion-form input[type="email"] {
+        width: 220px;
+        padding: 9px 12px;
+    }
+    
+    .suscripcion-form button {
+        padding: 9px 16px;
+    }
+}
+
+/* Móvil */
+@media screen and (max-width: 600px) {
+    .fila-suscripcion td.suscrip {
+        padding: 20px 15px;
+    }
+    
+    .suscripcion-contenido {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .suscripcion-texto h2 {
+        font-size: 20px;
+    }
+    
+    .suscripcion-texto p {
+        font-size: 13px;
+    }
+    
+    .suscripcion-form {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+    
+    .suscripcion-form input[type="email"] {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px 12px;
+    }
+    
+    .suscripcion-form button {
+        width: 100%;
+        padding: 11px 20px;
+    }
+    
+    .icono-compartir-input {
+        width: 28px;
+        height: 28px;
+    }
+}
